@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrecisionSurg | Premium Surgical Instruments</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="contact-info">
+                <a href="mailto:info@precisionsurg.com"><i class="fa-solid fa-envelope"></i> info@precisionsurg.com</a>
+                <a href="https://wa.me/1234567890"><i class="fa-brands fa-whatsapp"></i> +1 234 567 890</a>
+            </div>
+            <div class="language-switcher">
+                <button id="lang-btn" class="lang-btn">
+                    <i class="fa-solid fa-globe"></i> <span id="current-lang">English</span> <i
+                        class="fa-solid fa-chevron-down text-sm"></i>
+                </button>
+                <div class="lang-dropdown" id="lang-dropdown">
+                    <a href="#" data-lang="en">English</a>
+                    <a href="#" data-lang="ur">اردو (Urdu)</a>
+                    <a href="#" data-lang="ar">العربية (Arabic)</a>
+                    <a href="#" data-lang="fr">Français (French)</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-stethoscope"></i>
+                <span>Precision<strong>Surg</strong></span>
+            </a>
+
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link active" data-i18n="nav_home">Home</a></li>
+                    <li><a href="#about" class="nav-link" data-i18n="nav_about">About Us</a></li>
+                    <li><a href="#products" class="nav-link" data-i18n="nav_products">Products</a></li>
+                    <li><a href="#why-us" class="nav-link" data-i18n="nav_why_us">Why Choose Us</a></li>
+                    <li><a href="#certifications" class="nav-link" data-i18n="nav_certifications">Certifications</a>
+                    </li>
+                    <li><a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+                <a href="#products" class="btn-primary" data-i18n="nav_shop_now">Shop Now</a>
+            </nav>
+
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" id="mobile-nav">
+        <div class="mobile-nav-header">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-stethoscope"></i>
+                <span>Precision<strong>Surg</strong></span>
+            </a>
+            <button class="mobile-close-btn" id="mobile-close-btn">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="#home" class="mobile-link" data-i18n="nav_home">Home</a></li>
+            <li><a href="#about" class="mobile-link" data-i18n="nav_about">About Us</a></li>
+            <li><a href="#products" class="mobile-link" data-i18n="nav_products">Products</a></li>
+            <li><a href="#why-us" class="mobile-link" data-i18n="nav_why_us">Why Choose Us</a></li>
+            <li><a href="#certifications" class="mobile-link" data-i18n="nav_certifications">Certifications</a></li>
+            <li><a href="#contact" class="mobile-link" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+        <div class="mobile-nav-footer">
+            <a href="#products" class="btn-primary w-100 text-center" data-i18n="nav_shop_now">Shop Now</a>
+        </div>
+    </div>
+    <div class="overlay" id="overlay"></div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg"></div>
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="badge" data-i18n="hero_badge">Premium Quality</span>
+                    <h1 data-i18n="hero_title">Precision Crafted Surgical Instruments</h1>
+                    <p data-i18n="hero_subtitle">Global supplier of high-quality, precision-engineered stainless steel
+                        surgical instruments for hospitals and clinics worldwide.</p>
+                    <div class="hero-btns">
+                        <a href="#products" class="btn-primary" data-i18n="btn_view_products">View Products</a>
+                        <a href="#contact" class="btn-outline" data-i18n="btn_contact_us">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="about section">
+            <div class="container about-container">
+                <div class="about-image">
+                    <div class="img-wrapper">
+                        <!-- Placeholder for about image -->
+                        <div class="placeholder-img blue-tint">
+                            <i class="fa-solid fa-hospital fa-3x"></i>
+                        </div>
+                        <div class="experience-badge">
+                            <h2>25+</h2>
+                            <p>Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <div class="section-title">
+                        <span class="subtitle" data-i18n="about_subtitle">About Us</span>
+                        <h2 data-i18n="about_title">Trusted Manufacturer & Global Supplier</h2>
+                    </div>
+                    <p data-i18n="about_desc_1">PrecisionSurg is a leading manufacturer of premium surgical instruments,
+                        dedicated to providing healthcare professionals with reliable, precision-engineered tools.</p>
+                    <p data-i18n="about_desc_2">We utilize high-grade stainless steel and adhere strictly to
+                        international manufacturing standards, ensuring every instrument delivers optimal performance
+                        and durability in critical medical environments.</p>
+                    <ul class="about-list">
+                        <li><i class="fa-solid fa-check-circle"></i> <span data-i18n="about_list_1">Premium Stainless
+                                Steel</span></li>
+                        <li><i class="fa-solid fa-check-circle"></i> <span data-i18n="about_list_2">Precision
+                                Engineering</span></li>
+                        <li><i class="fa-solid fa-check-circle"></i> <span data-i18n="about_list_3">International
+                                Standard Compliance</span></li>
+                    </ul>
+                    <a href="#certifications" class="btn-primary mt-4" data-i18n="btn_learn_more">Learn More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="products section bg-light">
+            <div class="container">
+                <div class="section-title text-center">
+                    <span class="subtitle" data-i18n="products_subtitle">Our Store</span>
+                    <h2 data-i18n="products_title">High-Quality Medical Instruments</h2>
+                </div>
+
+                <!-- Category Filter -->
+                <div class="category-filter" id="category-filter">
+                    <button class="filter-btn active" data-filter="all" data-i18n="cat_all">All Products</button>
+                    <button class="filter-btn" data-filter="general" data-i18n="cat_general">General Surgery</button>
+                    <button class="filter-btn" data-filter="dental" data-i18n="cat_dental">Dental</button>
+                    <button class="filter-btn" data-filter="orthopedic" data-i18n="cat_orthopedic">Orthopedic</button>
+                    <button class="filter-btn" data-filter="beauty" data-i18n="cat_beauty">Beauty</button>
+                </div>
+
+                <!-- Product Grid -->
+                <div class="product-grid" id="product-grid">
+                    <!-- Products will be injected via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section id="why-us" class="why-us section">
+            <div class="container">
+                <div class="section-title text-center">
+                    <span class="subtitle" data-i18n="why_subtitle">Core Values</span>
+                    <h2 data-i18n="why_title">Why Choose PrecisionSurg</h2>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-gem"></i></div>
+                        <h3 data-i18n="feat_1_title">High Quality Materials</h3>
+                        <p data-i18n="feat_1_desc">We use only premium grade rust-proof stainless steel for maximum
+                            durability and sterilization safety.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-award"></i></div>
+                        <h3 data-i18n="feat_2_title">International Standards</h3>
+                        <p data-i18n="feat_2_desc">ISO certified manufacturing processes ensuring every instrument meets
+                            global healthcare requirements.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-tags"></i></div>
+                        <h3 data-i18n="feat_3_title">Competitive Prices</h3>
+                        <p data-i18n="feat_3_desc">Direct manufacturer pricing providing excellent value without
+                            compromising on quality.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-plane"></i></div>
+                        <h3 data-i18n="feat_4_title">Worldwide Shipping</h3>
+                        <p data-i18n="feat_4_desc">Reliable global logistics network ensuring prompt delivery to
+                            hospitals and distributors worldwide.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section id="certifications" class="certifications section bg-light">
+            <div class="container">
+                <div class="section-title text-center">
+                    <span class="subtitle" data-i18n="cert_subtitle">Quality Assurance</span>
+                    <h2 data-i18n="cert_title">Certifications & Quality Control</h2>
+                </div>
+                <div class="cert-grid">
+                    <div class="cert-item">
+                        <i class="fa-solid fa-certificate fa-3x"></i>
+                        <h4>ISO 9001:2015</h4>
+                        <p>Quality Management System</p>
+                    </div>
+                    <div class="cert-item">
+                        <i class="fa-solid fa-shield-halved fa-3x"></i>
+                        <h4>ISO 13485:2016</h4>
+                        <p>Medical Devices</p>
+                    </div>
+                    <div class="cert-item">
+                        <i class="fa-solid fa-globe fa-3x"></i>
+                        <h4>CE Mark</h4>
+                        <p>European Conformity</p>
+                    </div>
+                    <div class="cert-item">
+                        <i class="fa-solid fa-check-double fa-3x"></i>
+                        <h4>FDA Registered</h4>
+                        <p>US Food & Drug Admin</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="section-title text-center">
+                    <span class="subtitle" data-i18n="contact_subtitle">Get In Touch</span>
+                    <h2 data-i18n="contact_title">Contact Our Sales Team</h2>
+                </div>
+
+                <div class="contact-wrapper">
+                    <div class="contact-info-cards">
+                        <div class="contact-card">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <h4>Our Office</h4>
+                            <p>Sialkot, Punjab, Pakistan</p>
+                        </div>
+                        <div class="contact-card">
+                            <i class="fa-solid fa-envelope"></i>
+                            <h4>Email Us</h4>
+                            <p>info@precisionsurg.com</p>
+                            <p>sales@precisionsurg.com</p>
+                        </div>
+                        <div class="contact-card">
+                            <i class="fa-solid fa-phone"></i>
+                            <h4>Call Us</h4>
+                            <p>+92 300 1234567</p>
+                            <p>+1 234 567 890</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name" data-i18n="form_name">Your Name</label>
+                                    <input type="text" id="name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email" data-i18n="form_email">Your Email</label>
+                                    <input type="email" id="email" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject" data-i18n="form_subject">Subject</label>
+                                <input type="text" id="subject" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message" data-i18n="form_message">Message</label>
+                                <textarea id="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary w-100" data-i18n="btn_send">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <a href="#" class="logo footer-logo">
+                    <i class="fa-solid fa-stethoscope"></i>
+                    <span>Precision<strong>Surg</strong></span>
+                </a>
+                <p class="mt-4" data-i18n="footer_about">Premium quality surgical, dental, and beauty instruments
+                    manufacturer and global exporter.</p>
+                <div class="social-links mt-4">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_links">Quick Links</h4>
+                <ul>
+                    <li><a href="#home" data-i18n="nav_home">Home</a></li>
+                    <li><a href="#about" data-i18n="nav_about">About Us</a></li>
+                    <li><a href="#products" data-i18n="nav_products">Products</a></li>
+                    <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_categories">Categories</h4>
+                <ul>
+                    <li><a href="#" data-i18n="cat_general">General Surgery</a></li>
+                    <li><a href="#" data-i18n="cat_dental">Dental Instruments</a></li>
+                    <li><a href="#" data-i18n="cat_orthopedic">Orthopedic</a></li>
+                    <li><a href="#" data-i18n="cat_beauty">Beauty Instruments</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_newsletter">Newsletter</h4>
+                <p data-i18n="footer_newsletter_desc">Subscribe to get updates on new products and offers.</p>
+                <form class="newsletter-form mt-3">
+                    <input type="email" placeholder="Your Email" required>
+                    <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container text-center">
+                <p>&copy; 2026 PrecisionSurg. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Fixed WhatsApp Button -->
+    <a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" title="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Toast Notification (for cart) -->
+    <div id="toast" class="toast">
+        <i class="fa-solid fa-check-circle"></i> <span id="toast-msg">Item added to cart!</span>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/translations.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
